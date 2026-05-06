@@ -1,0 +1,6 @@
+_build/
+ebin/
+*.beam
+erl_crash.dump
+.rebar3/
+rebar3.crashdump

@@ -1,0 +1,8 @@
+{application, bot_app,
+ [{description, "Mini Bot Manager - Multi-agent pathfinding simulation"},
+  {vsn, "1.0.0"},
+  {modules, []},
+  {registered, [reservation_table, bot_manager]},
+  {applications, [kernel, stdlib, mnesia, cowboy, jsx]},
+  {env, [{http_port, 8765}]},
+  {mod, {bot_app, []}}]}.
